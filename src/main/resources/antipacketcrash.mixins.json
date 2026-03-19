@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.vulpeslab.antipacketcrash.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "PacketBundlePackerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

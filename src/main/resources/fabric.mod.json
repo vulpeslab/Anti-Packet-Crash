@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "anti-packet-crash",
+  "version": "1.0.0",
+  "name": "Anti Packet Crash",
+  "description": "Prevents the 'Too many packets in a bundle' crash caused by misbehaving servers.",
+  "license": "GPL-3.0-or-later",
+  "environment": "client",
+  "mixins": [
+    "antipacketcrash.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11-beta.1",
+    "java": ">=21"
+  }
+}
